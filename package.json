@@ -1,0 +1,16 @@
+{
+  "name": "logo-film-kit",
+  "version": "1.0.0",
+  "description": "Build a 20-second logo film from code: Blender, canvas and synthesized sound.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "preview": "node make.mjs preview",
+    "film": "node make.mjs film"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5",
+    "inter-ui": "^4",
+    "playwright-core": "^1"
+  }
+}

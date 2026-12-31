@@ -1,0 +1,8 @@
+node_modules/
+frames3d/
+build/
+index.html
+sound.wav
+*.mp4
+.DS_Store
+!example/*.mp4
