@@ -34,6 +34,9 @@ npm run preview
 npm run film
 ```
 
+To redo only part of it, add `-- 3d` (3D frames only) or `-- 2d` (everything else, reusing
+the 3D frames), for example `npm run film -- 2d`.
+
 `preview` makes a rough 15 fps version. `film` makes the full 1080p, 60 fps version; on an
 Apple M4 the 3D frames took roughly 15 minutes. If Blender isn't found, set `BLENDER` to
 the path of its executable. Tested on macOS only.
@@ -43,6 +46,7 @@ the path of its executable. Tested on macOS only.
 | File | What it does |
 |---|---|
 | `src/logo.svg` | Exact logo paths: first the wordmark, then the mark |
+| `src/normalize.mjs` | Converts any SVG path to the few commands the kit reads |
 | `src/scene3d.py` | Six Blender shots: glass, chrome, plastic, refraction over the wordmark |
 | `src/film.js` | Every drawn scene and the edit. `draw(t)` returns the frame at time `t` |
 | `src/build.mjs` | Writes the page, including the phone screen |
@@ -55,6 +59,21 @@ To look at single moments while editing, once the 3D frames exist:
 ```bash
 node src/capture.mjs stills 2.6,8.4,13.6 stills
 ```
+
+## What to change for a new logo
+
+- **`src/logo.svg`**: two paths, wordmark first. Convert the brand's file with
+  `node src/normalize.mjs raw.svg > src/logo.svg`; the build stops if it finds commands it
+  can't read.
+- **`src/scene3d.py`**: brand colors, the centers passed to `curve(...)`, the scale `K`,
+  the bevel, the camera values and the crop area of each shot.
+- **`src/film.js`**: colors, the letter table `LET`, the construction scene, the
+  brand's own transformation and the phone animation.
+- **`src/build.mjs`**: the phone screen.
+- **`src/sound.py`**: timings are typed in by hand, so update them when a scene changes.
+
+Tried on two other logos so far, Yeet and Linear. Each needed roughly half of `film.js`
+rewritten.
 
 ## Credits and licence
 

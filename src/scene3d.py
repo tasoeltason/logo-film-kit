@@ -27,7 +27,7 @@ def parse(d):
             for i in range(0,len(n),step):
                 p=(n[i],n[i+1]) if c=='L' else (n[i],p[1]) if c=='H' else (p[0],n[i]);cur.append([p,None,None])
     for s in subs:
-        if math.dist(s[0][0],s[-1][0])<1e-3 and len(s)>1: s[0][1]=s[-1][1];s.pop()
+        if math.dist(s[0][0],s[-1][0])<1e-2 and len(s)>1: s[0][1]=s[-1][1];s.pop()
     return subs
 
 def curve(name,d,cx,cy,k,extrude,bevel,res=3):

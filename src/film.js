@@ -213,7 +213,8 @@ function sPhone(t) {
   // rise, hold on the question and chart, then travel down to the buttons
   const u = P(lt, 0, .5, out), pan = P(lt, .62, 1.12, io), x = P(lt, 1.33, 1.5, y => y ** 3), z = 1.62 + .1 * pan + x * .7;
   ph.style.display = 'block';
-  ph.style.transform = `translateY(${lerp(1000, 46, u) - 575 * pan - x * 420}px) rotateX(${lerp(34, 5, u)}deg) rotateY(${lerp(-26, -11, u) + lt * 11}deg) rotateZ(${lerp(6, 1.6, u) - lt * 1.4}deg) scale(${z})`;
+  const r = Math.max(2, z); ph.style.zoom = r; // Chrome rasterizes 3D layers at 1x: lay out big, scale down, stay sharp
+  ph.style.transform = `translateY(${(lerp(1000, 46, u) - 575 * pan - x * 420) / r}px) rotateX(${lerp(34, 5, u)}deg) rotateY(${lerp(-26, -11, u) + lt * 11}deg) rotateZ(${lerp(6, 1.6, u) - lt * 1.4}deg) scale(${z / r})`;
   ph.style.opacity = 1 - x;
   el('q').textContent = Q.slice(0, Math.round(Q.length * P(lt, .12, .46)));
   const k = P(lt, .22, 1.02), pc = price(k);
