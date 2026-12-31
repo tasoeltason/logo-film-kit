@@ -104,8 +104,8 @@ the pipeline described below.
 **Rules**
 - Invented numbers, quotes or screens must be obviously invented. Never show fake data
   about a real market, person or customer.
-- If I don't own the brand, describe the film as an unofficial concept. If it's a gambling,
-  alcohol or other adult brand, also put the age limit on the last frame.
+- If I don't own the brand, call it an unofficial concept in your messages and any post text
+  you write, not in the video. End on the clean logo: no disclaimers or extra text.
 - Look for the brand's logo guidelines. If the film breaks them, tell me before I post it.
 - Don't log in, buy, post or publish anything. Give me the video and stop.
 - Credit the format: it was popularized on X by @meowdesigner ("hyperliquid.mp4").
