@@ -59,8 +59,7 @@ node src/capture.mjs stills 2.6,8.4,13.6 stills
 ## Credits and licence
 
 - The format was popularized on X by [@meowdesigner](https://x.com/meowdesigner/status/2137564246590230911)
-  (hyperliquid.mp4). [@0xasrequired](https://x.com/0xasrequired/status/2138352914183729342) made a version for Tread.
-  This is an independent recreation and contains none of their files.
+  (hyperliquid.mp4). This is an independent recreation and contains none of their files.
 - The code is MIT licensed. The Polymarket name, logo and interface design belong to
   Polymarket and are **not** covered by that licence. This project is not affiliated with
   or endorsed by Polymarket. The market, odds and volume shown in the film are invented.
